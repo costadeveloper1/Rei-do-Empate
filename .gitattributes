@@ -1,0 +1,31 @@
+# Configurações do Git para o projeto Rei dos Empates
+
+# Arquivos de texto
+*.md text
+*.txt text
+*.json text
+*.js text
+*.ts text
+*.tsx text
+*.css text
+*.html text
+*.py text
+
+# Arquivos binários
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.pdf binary
+
+# Arquivos de configuração
+.gitignore text
+.gitattributes text
+.env* text
+*.config.js text
+*.config.ts text
+
+# Arquivos do sistema
+.DS_Store binary
+Thumbs.db binary
