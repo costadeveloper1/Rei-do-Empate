@@ -1,0 +1,28 @@
+- Single responsibility (responsabiliade Unica)
+- Singre Source of truth (SSO)(Fonte Unica)
+- DRY - Dont Repeat Yourself
+- KISS - Kepp Simple, Stupid
+- YAGANI - You Aren't Gonna Need It
+
+1. Single Responsibility (Responsabilidade Única)
+Na analogia: Pense em um canivete suíço. Ele tem várias ferramentas. O princípio da responsabilidade única diz que é melhor ter uma ferramenta para cada tarefa: uma faca que só corta, uma tesoura que só corta, etc.
+
+
+
+2. Single Source of Truth (SSOT) - Fonte Única
+Na analogia: Imagine que o seu número de telefone está anotado em vários lugares diferentes (no seu celular, em um papel, na agenda de um amigo). Se você mudar de número, terá que atualizar em todos esses lugares. Se esquecer de um, a informação estará errada. A "fonte única" diz que você deve ter um só lugar (a sua agenda principal, por exemplo) para a informação.
+
+
+
+3. DRY - Don't Repeat Yourself (Não se Repita)
+Na analogia: Imagine que, toda vez que você fosse fazer café, você escrevesse o passo a passo completo. O princípio DRY diz: escreva a receita uma vez, e sempre a use.
+
+
+4. KISS - Keep It Simple, Stupid (Mantenha Simples, Estúpido)
+Na analogia: Pense em um controle remoto. É melhor ter um controle com 5 botões grandes e fáceis de entender do que um com 50 botões pequenos e confusos.
+
+
+
+5. YAGNI - You Aren't Gonna Need It (Você Não Vai Precisar Disso)
+Na analogia: Você não precisa comprar uma serra elétrica profissional para cortar um único pedaço de madeira. A serra manual já é suficiente.
+

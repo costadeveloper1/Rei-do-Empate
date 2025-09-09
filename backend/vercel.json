@@ -1,0 +1,16 @@
+{
+  "functions": {
+    "scripts/00_executar_processamento.py": {
+      "runtime": "python3.9",
+      "schedule": "0 3 * * *"
+    }
+  },
+  "env": {
+    "KAGGLE_USERNAME": "@kaggle_username",
+    "KAGGLE_KEY": "@kaggle_key",
+    "FIREBASE_PROJECT_ID": "@firebase_project_id",
+    "FIREBASE_SERVICE_ACCOUNT": "@firebase_service_account",
+    "TELEGRAM_BOT_TOKEN": "@telegram_bot_token",
+    "TELEGRAM_CHAT_ID": "@telegram_chat_id"
+  }
+}
